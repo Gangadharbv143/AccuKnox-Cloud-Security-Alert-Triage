@@ -14,3 +14,7 @@ Figma – UI/UX Design and Prototyping
 
 ## Author
 Gangadhar BV
+
+## Figma Project
+
+(https://www.figma.com/design/PeUcVAJ2aTIFCGFT4dqgYO/AccuKnox---Cloud-Security-Alert-Triage-Workflow)
